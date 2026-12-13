@@ -16,7 +16,7 @@ import {
   CartesianGrid, Tooltip, PieChart, Pie, Cell
 } from "recharts";
 
-const API = "http://localhost:5000/api";
+const API = "/api";
 
 const navigation = [
   { name: "Dashboard", icon: LayoutDashboard },
@@ -1610,3 +1610,4 @@ function App() {
 }
 
 export default App;
+

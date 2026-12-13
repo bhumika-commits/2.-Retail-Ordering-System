@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import './Storefront.css';
 
-const API = 'http://localhost:5000/api';
+const API = '/api';
 
 const money = (value) =>
   new Intl.NumberFormat('en-IN', {
@@ -946,3 +946,4 @@ function ProductCard({ product, onAdd }) {
     </article>
   );
 }
+
